@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.pkl binary
+*.joblib binary
+*.npy binary
+*.npz binary
+*.parquet binary
+*.sqlite binary
+*.png binary
+*.jpg binary
+*.pdf binary
+*.zip binary
+*.webp binary

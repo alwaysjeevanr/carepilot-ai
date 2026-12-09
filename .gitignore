@@ -1,0 +1,35 @@
+.local/
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+node_modules/
+
+# Local configuration, credentials and transient files
+.vscode/
+.idea/
+.codex/
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+.venv*/
+venv/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+htmlcov/
+.coverage.*
+.DS_Store
+Thumbs.db
+# Generated frontend output
+/frontend/dist/
+/frontend/build/
+.next/
+coverage/
